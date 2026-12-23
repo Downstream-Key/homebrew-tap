@@ -1,25 +1,25 @@
 class Cloak < Formula
-  desc "Command line tool for Cloak, the secrets manager for teams"
+  desc "Command line tool for Cloak. Secret Management at Scale"
   homepage "https://cloakapp.dev"
-  version "0.1.0"
+  version "0.1.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.0/cloak-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2af176747611a3a026f172306645f69239114337e2927a760484e1745c3485d1"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.1/cloak-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "d0e4e5424875052252b0d9f857829c80dcdd8cab7747ecbc7efcac0c48315894"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.0/cloak-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "d96716a879089e96a66be0f2c479522697af489efacdc76275f6a702a46c429e"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.1/cloak-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "09e780e2eff6a75ea34c9350f1112c3191fddc30d8616a918017174ce96f500c"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.0/cloak-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "dbf400bcaae8211b0a2a89d403a3d97a1afdb25c6376be4f6697e9917036de62"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.1/cloak-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d695cce9b174aec19af9c7fdfdf8301ee4e75d0f8eae09592dc3e5b99563fb25"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.0/cloak-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a72a6c2ce03bee3d0cf741dfd8542bf10fe78aca0c58aa1680af9c03c36f2dbb"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.1.1/cloak-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "b78603801371a1fdfe57d0e9ffe39268a944b044dd7ea1d4aaccfaba4dbac9a8"
     end
   end
   license "Apache-2.0"
