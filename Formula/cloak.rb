@@ -1,25 +1,25 @@
 class Cloak < Formula
   desc "Command line tool for Cloak. Secret Management at Scale"
   homepage "https://cloakapp.dev"
-  version "0.3.1"
+  version "0.3.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.1/cloak-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "17099beab77cfc872fc1a9377979288dde18af3753d1a308e3cb31d1fd1149af"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.2/cloak-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "2c58b8d3f567bf084a077cb0d4a7fd9b3ddfca4229036d3d8600c436e614889a"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.1/cloak-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "0a02d2086f8fd643d6e2f814151631e8f71608d43c1b9c97f604f08511c89efa"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.2/cloak-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "a6a9546eab475e7006c74a5c0d6cbf444c52603e7c773210a80b7473548a9c98"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.1/cloak-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "fec7260d32294a09ae917b8dd9810bd6c61bf59bbedfdd4edbb911c1c0b320b3"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.2/cloak-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "56a7770093430c61f2ebbda4b0ce0e588ba9d4bae5b7f0054754f3a43ab88ac8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.1/cloak-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "de19fc4cd366925d0d3ead532fca76fdf293a192655c792079b68c1a8fdc8ee6"
+      url "https://github.com/Downstream-Key/cloak-cli/releases/download/v0.3.2/cloak-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "ddd5dc8c63940c307b98d24817132b67ffe64183f9f5b2ebab8c08b001f637f3"
     end
   end
   license "Apache-2.0"
